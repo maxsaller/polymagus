@@ -68,3 +68,7 @@ All three are in the in-game mod menu. Script Extender is not needed.
 - The mod menu shows no picture or description for mods installed this way. The subclass itself has all its art and text.
 - From level 18, your spells show up under the Common tab.
 - Respec your wizard at Withers if you add the mod to an existing save.
+
+## Credits
+
+Credit to CALAMITY PUNK PUBLISHING for collaboration on the subclass.
