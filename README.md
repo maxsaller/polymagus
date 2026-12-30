@@ -72,3 +72,14 @@ All three are in the in-game mod menu. Script Extender is not needed.
 ## Credits
 
 Credit to CALAMITY PUNK PUBLISHING for collaboration on the subclass.
+
+## License
+
+Copyright (c) 2026 Max Saller
+
+- **The mod, its text and its art:** [CC BY-NC-SA 4.0](LICENSE). You can share and adapt them if you give credit, don't use them commercially, and share your version under the same license.
+- **The install scripts** (`install.sh` and `Makefile`): [MIT](LICENSE-MIT).
+
+These licenses cover only original work in this repository. Baldur's Gate 3 belongs to Larian Studios, and Dungeons & Dragons to Wizards of the Coast.
+
+Polymagus is unofficial Fan Content permitted under the [Fan Content Policy](https://company.wizards.com/en/legal/fancontentpolicy). Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.
